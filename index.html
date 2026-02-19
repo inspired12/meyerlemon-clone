@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - MeyerLemon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Mitr:wght@400;500;600&family=Mulish:wght@400;600;700;800&family=Niconne&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'ml-green-dark': '#1B4300',
+            'ml-green': '#42652B',
+            'ml-green-light': '#D2EDC2',
+            'ml-green-muted': 'rgba(146, 193, 118, 0.32)',
+            'ml-gold': '#A0710A',
+            'ml-gold-light': '#EEB876',
+            'ml-cream': '#F6F1B8',
+            'ml-mint': '#E1F9F4',
+            'ml-near-white': '#FEFBFB',
+            'ml-dark': '#111111',
+          },
+          fontFamily: {
+            'mulish': ['Mulish', 'sans-serif'],
+            'niconne': ['Niconne', 'cursive'],
+            'mitr': ['Mitr', 'sans-serif'],
+            'merriweather': ['Merriweather Sans', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Mulish', sans-serif; }
+    .flip-card { perspective: 1000px; }
+    .flip-card-inner { transition: transform 0.6s; transform-style: preserve-3d; }
+    .flip-card:hover .flip-card-inner { transform: rotateY(180deg); }
+    .flip-card-front, .flip-card-back { backface-visibility: hidden; }
+    .flip-card-back { transform: rotateY(180deg); }
+  </style>
+</head>
+<body class="bg-white text-ml-dark font-mulish">
+
+  <!-- ==================== NAV ==================== -->
+  <nav class="bg-ml-green-dark text-white py-3 px-6 flex items-center justify-between sticky top-0 z-50">
+    <a href="#" class="font-niconne text-3xl text-ml-cream hover:text-white transition">MeyerLemon</a>
+    <ul class="hidden md:flex items-center gap-8 text-sm font-semibold tracking-wide">
+      <li><a href="#" class="text-ml-gold-light hover:text-white transition">Home</a></li>
+      <li><a href="#about" class="hover:text-ml-gold-light transition">🍋 About</a></li>
+      <li><a href="#services" class="hover:text-ml-gold-light transition">🍋 Initiatives</a></li>
+      <li><a href="#" class="hover:text-ml-gold-light transition">🍋 Blog</a></li>
+      <li><a href="#contact" class="hover:text-ml-gold-light transition">Contact</a></li>
+    </ul>
+    <!-- Mobile hamburger -->
+    <button id="mobile-menu-btn" class="md:hidden text-white text-2xl">&#9776;</button>
+  </nav>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-ml-green-dark text-white px-6 py-4 space-y-3 text-sm font-semibold">
+    <a href="#" class="block text-ml-gold-light">Home</a>
+    <a href="#about" class="block">🍋 About</a>
+    <a href="#services" class="block">🍋 Initiatives</a>
+    <a href="#" class="block">🍋 Blog</a>
+    <a href="#contact" class="block">Contact</a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <header class="relative min-h-[600px] lg:min-h-[700px] flex items-center bg-cover bg-center" style="background-image: url('images/hero-bg.png');">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/50 to-transparent"></div>
+    <div class="relative z-10 max-w-2xl px-8 md:px-16 py-20">
+      <h1 class="font-niconne text-5xl md:text-6xl lg:text-7xl text-white leading-tight drop-shadow-lg">
+        Meyer Lemon<br>Enrichment Initiative
+      </h1>
+      <p class="mt-4 text-white/90 text-lg md:text-xl font-merriweather leading-relaxed max-w-lg">
+        Nurturing Tomorrow: Blending innovation and education to grow in harmony with nature.
+      </p>
+      <a href="#services" class="mt-8 inline-block bg-ml-green text-white font-bold text-sm px-8 py-3 rounded hover:bg-ml-green-dark transition">
+        Support Our Initiatives
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about" class="py-20 px-6 md:px-16 lg:px-24 bg-white">
+    <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-12">
+      <!-- Image -->
+      <div class="w-full lg:w-5/12 flex-shrink-0">
+        <img src="images/about-img.jpg" alt="Lemon art" class="rounded-2xl shadow-lg w-full object-cover max-h-[500px]">
+      </div>
+      <!-- Text -->
+      <div class="w-full lg:w-7/12">
+        <p class="text-ml-green font-semibold text-sm tracking-widest uppercase">Building Bonds, Crafting Balance:</p>
+        <h2 class="mt-2 font-mitr text-4xl md:text-5xl font-semibold text-ml-dark leading-tight">
+          Planting Seeds for a thriving future
+        </h2>
+        <p class="mt-6 text-gray-600 leading-relaxed">
+          Our initiatives aims to craft a balance, so that while we move forward with technology and innovation, we remain deeply connected to what matters most: our families, our well-being and the natural world around us.
+        </p>
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="flex items-start gap-3">
+            <img src="images/checkmark-icon.png" alt="check" class="w-6 h-6 mt-0.5">
+            <span class="text-sm text-gray-700">Educational technologies that enable growth</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <img src="images/checkmark-icon.png" alt="check" class="w-6 h-6 mt-0.5">
+            <span class="text-sm text-gray-700">Human ingenuity and collaborative intelligence evolving in harmony</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <img src="images/checkmark-icon.png" alt="check" class="w-6 h-6 mt-0.5">
+            <span class="text-sm text-gray-700">Empower technology to nurture, not deplete</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <img src="images/checkmark-icon.png" alt="check" class="w-6 h-6 mt-0.5">
+            <span class="text-sm text-gray-700">Solutions that serve both humanity and the natural world</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROMO CARDS ==================== -->
+  <section class="py-12 px-6 md:px-16 lg:px-24 bg-white">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Card Left -->
+      <div class="relative rounded-2xl overflow-hidden min-h-[300px] bg-cover bg-center flex items-end" style="background-image: url('images/promo-left.jpg');">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
+        <div class="relative z-10 p-8">
+          <p class="text-ml-gold-light text-xs font-bold tracking-wider uppercase">Get Extra 30% Off</p>
+          <h3 class="text-white font-mitr text-2xl md:text-3xl font-semibold mt-1">Kokedama kits and custom Kokes</h3>
+          <a href="#" class="mt-4 inline-block bg-ml-green text-white text-sm font-bold px-6 py-2 rounded hover:bg-ml-green-dark transition">Shop Now</a>
+        </div>
+      </div>
+      <!-- Card Right -->
+      <div class="relative rounded-2xl overflow-hidden min-h-[300px] bg-cover bg-center flex items-end" style="background-image: url('images/promo-right.png');">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
+        <div class="relative z-10 p-8">
+          <p class="text-ml-gold-light text-xs font-bold tracking-wider uppercase">Get Extra 60% Off</p>
+          <h3 class="text-white font-mitr text-2xl md:text-3xl font-semibold mt-1">Subscribe to our learning club</h3>
+          <a href="#" class="mt-4 inline-block bg-ml-green text-white text-sm font-bold px-6 py-2 rounded hover:bg-ml-green-dark transition">Subscribe Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section id="services" class="py-20 px-6 md:px-16 lg:px-24 bg-white">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="text-ml-green font-semibold text-sm tracking-widest uppercase">Our Services</p>
+      <h2 class="mt-2 font-mitr text-4xl md:text-5xl font-semibold text-ml-dark">Gardening Design Education</h2>
+    </div>
+    <div class="max-w-6xl mx-auto mt-14 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Service 1 -->
+      <div class="flip-card h-[480px] rounded-2xl">
+        <div class="flip-card-inner relative w-full h-full">
+          <div class="flip-card-front absolute inset-0 bg-ml-near-white rounded-2xl shadow-md flex flex-col items-center text-center p-8">
+            <div class="w-16 h-16 rounded-full bg-ml-green-light flex items-center justify-center text-ml-green text-2xl mb-4">🌱</div>
+            <h3 class="font-mitr text-xl font-semibold">Digitize your Garden</h3>
+            <p class="text-gray-600 text-sm mt-3 leading-relaxed">Birds Eye View, Fish Eye Lens, To better Understand your Vision and potential.</p>
+            <img src="images/service-1.jpg" alt="Digitize your Garden" class="mt-6 rounded-xl object-cover w-full h-48">
+          </div>
+          <div class="flip-card-back absolute inset-0 bg-ml-green rounded-2xl shadow-md flex items-center justify-center p-8">
+            <div class="text-center text-white">
+              <h3 class="font-mitr text-xl font-semibold">Digitize your Garden</h3>
+              <p class="text-white/80 text-sm mt-3 leading-relaxed">Capture your entire garden digitally — aerial views, detailed lens work, and 3D mapping to understand every corner of your space.</p>
+              <a href="#" class="mt-6 inline-flex items-center justify-center w-10 h-10 rounded-full bg-ml-gold-light text-ml-green-dark text-lg">→</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Service 2 -->
+      <div class="flip-card h-[480px] rounded-2xl">
+        <div class="flip-card-inner relative w-full h-full">
+          <div class="flip-card-front absolute inset-0 bg-ml-near-white rounded-2xl shadow-md flex flex-col items-center text-center p-8">
+            <div class="w-16 h-16 rounded-full bg-ml-green-light flex items-center justify-center text-ml-green text-2xl mb-4">🌿</div>
+            <h3 class="font-mitr text-xl font-semibold">Design your Future</h3>
+            <p class="text-gray-600 text-sm mt-3 leading-relaxed">Envision possible futures rapidly aligned with your desired activities & microclimates</p>
+            <img src="images/service-2.jpg" alt="Design your Future" class="mt-6 rounded-xl object-cover w-full h-48">
+          </div>
+          <div class="flip-card-back absolute inset-0 bg-ml-green rounded-2xl shadow-md flex items-center justify-center p-8">
+            <div class="text-center text-white">
+              <h3 class="font-mitr text-xl font-semibold">Design your Future</h3>
+              <p class="text-white/80 text-sm mt-3 leading-relaxed">Rapidly prototype garden designs aligned with your lifestyle, local climate, and long-term vision.</p>
+              <a href="#" class="mt-6 inline-flex items-center justify-center w-10 h-10 rounded-full bg-ml-gold-light text-ml-green-dark text-lg">→</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Service 3 -->
+      <div class="flip-card h-[480px] rounded-2xl">
+        <div class="flip-card-inner relative w-full h-full">
+          <div class="flip-card-front absolute inset-0 bg-ml-near-white rounded-2xl shadow-md flex flex-col items-center text-center p-8">
+            <div class="w-16 h-16 rounded-full bg-ml-green-light flex items-center justify-center text-ml-green text-2xl mb-4">🍃</div>
+            <h3 class="font-mitr text-xl font-semibold">Harvest your Growth</h3>
+            <p class="text-gray-600 text-sm mt-3 leading-relaxed">Reap the benefits of health, nutrition, and insights to help the next generation plant seeds.</p>
+            <img src="images/service-3.jpg" alt="Harvest your Growth" class="mt-6 rounded-xl object-cover w-full h-48">
+          </div>
+          <div class="flip-card-back absolute inset-0 bg-ml-green rounded-2xl shadow-md flex items-center justify-center p-8">
+            <div class="text-center text-white">
+              <h3 class="font-mitr text-xl font-semibold">Harvest your Growth</h3>
+              <p class="text-white/80 text-sm mt-3 leading-relaxed">Track growth, harvest cycles, and nutritional value — passing knowledge to future gardeners.</p>
+              <a href="#" class="mt-6 inline-flex items-center justify-center w-10 h-10 rounded-full bg-ml-gold-light text-ml-green-dark text-lg">→</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NUMBERED FEATURES ==================== -->
+  <section class="py-20 px-6 md:px-16 lg:px-24 bg-ml-near-white">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-10 items-center">
+      <!-- Left column: 01-03 -->
+      <div class="space-y-10">
+        <div>
+          <span class="font-mitr text-4xl font-bold text-ml-green/20">01</span>
+          <h3 class="font-mitr text-xl font-semibold mt-1">Smart <span class="text-ml-green">& Creative</span></h3>
+          <p class="text-gray-600 text-sm mt-2 leading-relaxed">Blend human ideas with AI to solve big problems.</p>
+        </div>
+        <div>
+          <span class="font-mitr text-4xl font-bold text-ml-green/20">02</span>
+          <h3 class="font-mitr text-xl font-semibold mt-1">Build on <span class="text-ml-green">Better</span></h3>
+          <p class="text-gray-600 text-sm mt-2 leading-relaxed">Our work helps people and the planet for years to come.</p>
+        </div>
+        <div>
+          <span class="font-mitr text-4xl font-bold text-ml-green/20">03</span>
+          <h3 class="font-mitr text-xl font-semibold mt-1">Learn & Grow</h3>
+          <p class="text-gray-600 text-sm mt-2 leading-relaxed">We make learning easy so you can keep improving.</p>
+        </div>
+      </div>
+      <!-- Center image -->
+      <div class="flex justify-center">
+        <img src="images/features-center.jpg" alt="Lemon tree" class="rounded-2xl shadow-lg w-full max-w-sm object-cover h-[450px]">
+      </div>
+      <!-- Right column: 04-06 -->
+      <div class="space-y-10">
+        <div class="text-right lg:text-left">
+          <span class="font-mitr text-4xl font-bold text-ml-green/20">04</span>
+          <h3 class="font-mitr text-xl font-semibold mt-1">Accessible <span class="text-ml-green">& Easy</span></h3>
+          <p class="text-gray-600 text-sm mt-2 leading-relaxed">Everything we create is built to be as accessible as possible</p>
+        </div>
+        <div class="text-right lg:text-left">
+          <span class="font-mitr text-4xl font-bold text-ml-green/20">05</span>
+          <h3 class="font-mitr text-xl font-semibold mt-1">Simple & <span class="text-ml-green">Powerful</span></h3>
+          <p class="text-gray-600 text-sm mt-2 leading-relaxed">Easy to use, but built to make a real impact.</p>
+        </div>
+        <div class="text-right lg:text-left">
+          <span class="font-mitr text-4xl font-bold text-ml-green/20">06</span>
+          <h3 class="font-mitr text-xl font-semibold mt-1">Always <span class="text-ml-green">Improving</span></h3>
+          <p class="text-gray-600 text-sm mt-2 leading-relaxed">We keep evolving to shape a brighter future!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="contact" class="bg-ml-green-dark text-white py-16 px-6 md:px-16 lg:px-24">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+      <!-- Brand -->
+      <div>
+        <a href="#" class="font-niconne text-3xl text-ml-cream">MeyerLemon</a>
+        <p class="mt-4 text-white/70 text-sm leading-relaxed">
+          A hybrid of resilience and brilliance—sweeter than most, and born from challenge. It thrives where others struggle, turning harsh seasons into vibrant flavor. More than a fruit, it's a symbol of how strength and creativity can shape a brighter, more hopeful tomorrow.
+        </p>
+        <p class="mt-4 text-ml-gold-light text-sm italic">"Life never gave us lemons, we invented them"</p>
+      </div>
+      <!-- Quick Links -->
+      <div>
+        <h4 class="font-mitr text-lg font-semibold mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-white/70 text-sm">
+          <li><a href="#" class="hover:text-ml-gold-light transition">Home Page</a></li>
+          <li><a href="#about" class="hover:text-ml-gold-light transition">About us</a></li>
+          <li><a href="#services" class="hover:text-ml-gold-light transition">Shop</a></li>
+          <li><a href="#" class="hover:text-ml-gold-light transition">Blog Posts</a></li>
+          <li><a href="#contact" class="hover:text-ml-gold-light transition">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Contacts -->
+      <div>
+        <h4 class="font-mitr text-lg font-semibold mb-4">Contacts</h4>
+        <div class="space-y-3 text-white/70 text-sm">
+          <p>📍 Coming Soon</p>
+          <p>📞 Soon</p>
+          <p>✉️ contact@domain.com</p>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-white/20 flex flex-col md:flex-row items-center justify-between text-white/50 text-xs">
+      <p>&copy; 2025 MeyerLemon</p>
+      <div class="flex gap-4 mt-2 md:mt-0">
+        <a href="#" class="hover:text-white transition">Privacy Policy</a>
+        <span>-</span>
+        <a href="#" class="hover:text-white transition">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
